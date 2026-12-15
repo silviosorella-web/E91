@@ -1,2 +1,3 @@
 # E91
-Numerical material and reproducibility code for the E91 manuscript.
+
+See the [numerical material and reproduction instructions](E91/README.md).
